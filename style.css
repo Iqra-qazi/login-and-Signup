@@ -1,0 +1,43 @@
+body{
+    background-image: url(https://i.pinimg.com/736x/4e/73/b6/4e73b64159bd999f5486c4ac84fce308.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+body.home {
+  background-image: url("https://i.pinimg.com/736x/59/d9/91/59d991d07946c2f74ffa547b9aacb070.jpg");
+   background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.card{
+    background-color: #E4DBFA;
+    border-radius: 20px;
+}
+.heading{
+    font-family: cursive;
+    font-size: 70px;
+    color:purple;
+}
+.heroHeading{
+    padding: 10px;
+}
+.submit{
+    background-color:#372d52 ;
+    color: white;
+    width: 100px;
+   
+    margin-top: 10px;
+}
+.submit:hover{
+     color: white;
+      background-color:#4c4955 ;
+}
+.img-hero{
+    width: 50%;
+  
+    display: block;
+  margin: auto;
+}
+.form-control{
+    outline: none;
+}
